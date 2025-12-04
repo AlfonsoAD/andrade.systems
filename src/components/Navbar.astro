@@ -1,0 +1,148 @@
+---
+const navLinks = [
+  { name: "Inicio", href: "#hero" },
+  { name: "Servicios", href: "#services" },
+  { name: "Proyectos", href: "#projects" },
+  { name: "Contacto", href: "#contact" },
+];
+---
+
+<header
+  class="fixed top-0 w-full z-50 transition-all duration-300"
+  id="navbar"
+  data-aos="fade-down"
+  data-aos-delay="200"
+>
+  <div class="glass-panel mx-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo -->
+        <div class="shrink-0">
+          <a
+            href="#"
+            class="text-2xl font-bold font-code text-cyan-400 tracking-tighter"
+          >
+            &lt; Andrade.Systems /&gt;
+          </a>
+        </div>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex space-x-8 items-center">
+          {
+            navLinks.map((link) => (
+              <a
+                href={link.href}
+                class="text-slate-300 hover:text-cyan-400 transition-colors text-sm font-medium"
+              >
+                {link.name}
+              </a>
+            ))
+          }
+          <a
+            href="#"
+            class="ml-4 px-4 py-2 border border-cyan-500 text-cyan-400 rounded hover:bg-cyan-500/10 transition-all text-sm font-medium"
+          >
+            Descargar CV
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden flex items-center z-50">
+          <button
+            id="mobile-menu-btn"
+            class="text-slate-300 hover:text-white focus:outline-none"
+            aria-label="Menu"
+          >
+            <svg
+              id="menu-icon"
+              class="h-6 w-6 transition-transform duration-300"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+            <svg
+              id="close-icon"
+              class="h-6 w-6 hidden transition-transform duration-300"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div
+      id="mobile-menu"
+      class="fixed inset-0 z-40 bg-slate-900/98 backdrop-blur-xl transform translate-x-full transition-transform duration-300 md:hidden flex flex-col justify-center items-center"
+    >
+      <div class="space-y-8 text-center">
+        {
+          navLinks.map((link) => (
+            <a
+              href={link.href}
+              class="block text-2xl font-bold text-slate-300 hover:text-cyan-400 transition-colors"
+              onclick="document.getElementById('mobile-menu').classList.add('translate-x-full'); document.getElementById('menu-icon').classList.remove('hidden'); document.getElementById('close-icon').classList.add('hidden');"
+            >
+              {link.name}
+            </a>
+          ))
+        }
+        <div class="pt-8">
+          <a
+            href="#"
+            class="px-8 py-3 border border-cyan-500 text-cyan-400 rounded-lg hover:bg-cyan-500/10 transition-all text-lg font-medium"
+          >
+            Descargar CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  const navbar = document.getElementById("navbar");
+  const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+  const menuIcon = document.getElementById("menu-icon");
+  const closeIcon = document.getElementById("close-icon");
+
+  mobileMenuBtn?.addEventListener("click", () => {
+    const isClosed = mobileMenu?.classList.contains("translate-x-full");
+
+    if (isClosed) {
+      mobileMenu?.classList.remove("translate-x-full");
+      menuIcon?.classList.add("hidden");
+      closeIcon?.classList.remove("hidden");
+      document.body.style.overflow = "hidden"; // Prevent scrolling
+    } else {
+      mobileMenu?.classList.add("translate-x-full");
+      menuIcon?.classList.remove("hidden");
+      closeIcon?.classList.add("hidden");
+      document.body.style.overflow = ""; // Restore scrolling
+    }
+  });
+
+  // Optional: Add scroll effect to navbar background opacity if needed
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 20) {
+      navbar?.classList.add("shadow-lg");
+    } else {
+      navbar?.classList.remove("shadow-lg");
+    }
+  });
+</script>

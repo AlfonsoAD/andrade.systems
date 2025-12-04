@@ -1,0 +1,140 @@
+---
+
+---
+
+<section
+  id="hero"
+  class="relative min-h-screen flex items-center pt-20 overflow-hidden"
+  data-aos="fade-up"
+>
+  <!-- Background decoration -->
+  <div
+    class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10"
+    data-aos="fade-up"
+    data-aos-delay="100"
+  >
+    <div
+      class="absolute top-[-10%] right-[-5%] w-[500px] h-[500px] bg-cyan-500/20 rounded-full blur-[120px]"
+      data-aos="fade-up"
+      data-aos-delay="200"
+    >
+    </div>
+    <div
+      class="absolute bottom-[-10%] left-[-10%] w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[100px]"
+    >
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <!-- Text Content -->
+      <div class="space-y-8" data-aos="fade-right" data-aos-delay="100">
+        <div>
+          <span class="text-cyan-400 font-code font-medium tracking-wide"
+            >Hola, soy Alfonso Andrade</span
+          >
+          <h1
+            class="mt-4 text-5xl md:text-6xl font-bold leading-tight text-slate-50"
+          >
+            Ingeniero en Sistemas Computacionales <br />
+            <span
+              class="text-transparent bg-clip-text bg-linear-to-r from-cyan-400 to-blue-500"
+            >
+              Full Stack & Arquitecto
+            </span>
+          </h1>
+          <p class="mt-6 text-lg text-slate-400 max-w-xl leading-relaxed">
+            Transformo necesidades de negocio complejas en ecosistemas digitales
+            escalables. Co-Fundador de <span class="text-cyan-400 font-medium"
+              >Innobytes Tech</span
+            >.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-4">
+          <a
+            href="#contact"
+            class="px-8 py-4 bg-cyan-600 hover:bg-cyan-500 text-white rounded-md font-medium transition-all shadow-lg shadow-cyan-500/25"
+          >
+            Hablemos de tu proyecto
+          </a>
+          <a
+            href="#projects"
+            class="px-8 py-4 border border-slate-700 text-slate-300 hover:text-white hover:border-slate-500 rounded-md font-medium transition-all"
+          >
+            Ver portafolio
+          </a>
+        </div>
+      </div>
+
+      <!-- Visual Content (Code Block) -->
+      <div
+        class="relative hidden lg:block"
+        data-aos="fade-left"
+        data-aos-delay="200"
+      >
+        <div
+          class="glass-panel rounded-lg p-1 border border-slate-700/50 shadow-2xl transform rotate-1 hover:rotate-0 transition-transform duration-500"
+        >
+          <div
+            class="bg-slate-900 rounded-md p-6 font-code text-sm leading-relaxed overflow-hidden"
+          >
+            <div class="flex gap-2 mb-4">
+              <div class="w-3 h-3 rounded-full bg-red-500"></div>
+              <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+              <div class="w-3 h-3 rounded-full bg-green-500"></div>
+            </div>
+
+            <div class="text-slate-300">
+              <pre
+                class="font-code"><span class="text-purple-400">package</span> main
+
+<span class="text-purple-400">import</span> (
+  "fmt"
+  "github.com/innobytes/core"
+)
+
+<span class="text-purple-400">type</span> <span class="text-yellow-300">Architect</span> <span class="text-purple-400">struct</span> {'{'}
+  Name      <span class="text-blue-400">string</span>
+  Role      <span class="text-blue-400">string</span>
+  Focus     []<span class="text-blue-400">string</span>
+{'}'}
+
+<span class="text-purple-400">func</span> <span class="text-blue-400">main</span>() {'{'}
+  me := Architect{'{'}
+    Name: <span class="text-green-400">"Alfonso Andrade"</span>,
+    Role: <span class="text-green-400">"Full Stack & Tech Lead"</span>,
+    Focus: []<span class="text-blue-400">string</span>{'{'}
+      <span class="text-green-400">"Scalability"</span>,
+      <span class="text-green-400">"Clean Architecture"</span>,
+    {'}'},
+  {'}'}
+  
+  fmt.<span class="text-yellow-300">Printf</span>(<span class="text-green-400">"Building the future with %v\n"</span>, me.Name)
+{'}'}
+<span class="animate-pulse inline-block w-2 h-4 bg-cyan-400 align-middle" /></pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating elements -->
+        <div
+          class="absolute -top-6 -right-6 bg-slate-800 p-2 rounded-lg shadow-xl border border-slate-700 animate-bounce"
+          style="animation-duration: 3s;"
+        >
+          <span class="text-cyan-400 font-bold text-xl">
+            <img src="/go.svg" alt="Go" class="w-14 h-14" />
+          </span>
+        </div>
+        <div
+          class="absolute -bottom-8 -left-8 bg-slate-800 p-2 rounded-lg shadow-xl border border-slate-700 animate-bounce"
+          style="animation-duration: 4s;"
+        >
+          <span class="text-blue-500 font-bold text-xl">
+            <img src="/typescript.svg" alt="TypeScript" class="w-11 h-11" />
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,80 @@
+---
+const stack = [
+  {
+    category: "Core Backend",
+    description: "La base",
+    items: [
+      { name: "Go", desc: "APIs & Concurrencia", icon: '/go.svg' },
+      { name: "NodeJs", desc: "Microservicios", icon: "/nodejs.svg" }, 
+      { name: "PostgreSQL", desc: "Datos Relacionales & JSONB", icon: "/pgsql.svg" }, 
+    ]
+  },
+  {
+    category: "Modern Frontend",
+    description: "La experiencia",
+    items: [
+      { name: "Angular", desc: "SPA Enterprise & RxJS", icon: '/angular.svg' },
+      { name: "Astro", desc: "Performance First & Content", icon: "/favicon.svg" }, 
+      { name: "TypeScript", desc: "Tipado Seguro & Escalabilidad", icon: "/typescript.svg" }, 
+      { name: "Tailwind", desc: "Diseño Rápido & Consistente", icon: "/tailwind.svg" },
+    ]
+  },
+  {
+    category: "Infra & Cloud",
+    description: "El despliegue",
+    items: [
+      { name: "DigitalOcean", desc: "VPS & Managed Databases", icon: "/digitalocean.svg" },
+      { name: "Railway", desc: "Container & CI/CD", icon: "/railway.svg" },
+      { name: "Windows Server", desc: "Servidores & IIS", icon: "/microsoft.svg" } ,
+      { name: "Neon Tech", desc: "PostgreSQL Cloud", icon: "/neon.svg" }
+    ]
+  }
+];
+---
+
+<section class="py-20 relative" data-aos="fade-up">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16" data-aos="fade-up" data-aos-delay="100">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Stack Tecnológico</h2>
+      <p class="text-slate-400">Herramientas seleccionadas para rendimiento y escalabilidad</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      {stack.map((group) => (
+        <div
+          class="glass-panel p-6 rounded-xl hover:border-cyan-500/30 transition-all duration-300"
+          data-aos="fade-up"
+          data-aos-delay={group.category === "Core Backend" ? 150 : group.category === "Modern Frontend" ? 250 : 350}
+        >
+          <div class="mb-6">
+            <h3 class="text-xl font-bold text-slate-100">{group.category}</h3>
+            <p class="text-sm text-cyan-400 font-medium">{group.description}</p>
+          </div>
+          
+          <div class="space-y-4">
+            {group.items.map((item, idx) => (
+              <div
+                class="group flex items-center p-3 rounded-lg hover:bg-slate-800/50 transition-colors relative cursor-default"
+                data-aos="fade-up"
+                data-aos-delay={150 + idx * 80}
+              >
+                <div class="w-10 h-10 rounded  items-center justify-center mr-4 text-slate-300 group-hover:text-cyan-400 transition-colors">
+                  <img src={item.icon} alt={`Logo de ${item.name}`} />
+                </div>
+                <div>
+                  <div class="font-medium text-slate-200">{item.name}</div>
+                </div>
+                
+                <!-- Tooltip -->
+                <div class="absolute left-1/2 -translate-x-1/2 bottom-full mb-2 px-3 py-1 bg-slate-900 border border-slate-700 text-xs text-cyan-300 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none z-10 shadow-lg">
+                  {item.desc}
+                  <div class="absolute top-full left-1/2 -translate-x-1/2 border-4 border-transparent border-t-slate-700"></div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

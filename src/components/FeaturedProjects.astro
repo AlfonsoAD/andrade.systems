@@ -1,0 +1,218 @@
+---
+
+---
+
+<section id="projects" class="py-24 bg-slate-900/30">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Proyectos Destacados</h2>
+      <div class="h-1 w-20 bg-cyan-500 rounded"></div>
+    </div>
+
+    <!-- Project Card -->
+    <div
+      class="glass-panel rounded-2xl overflow-hidden border border-slate-700/50 hover:border-cyan-500/30 transition-all duration-300"
+    >
+      <div class="grid grid-cols-1 lg:grid-cols-2">
+        <!-- Image Section -->
+        <div class="relative bg-slate-800 h-64 lg:h-auto overflow-hidden group">
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent z-10 opacity-60"
+          >
+          </div>
+          <!-- Placeholder for Project Screenshot -->
+          <div
+            class="w-full h-full bg-slate-800 flex items-center justify-center group-hover:scale-105 transition-transform duration-700"
+          >
+            <span class="font-code text-slate-600 text-lg"
+              >/assets/projects/twt-dashboard.png</span
+            >
+          </div>
+
+          <div class="absolute bottom-4 left-4 z-20 flex gap-2">
+            <span
+              class="px-3 py-1 bg-slate-900/80 backdrop-blur text-xs font-mono text-cyan-400 border border-cyan-500/30 rounded-full"
+            >
+              Logística & Transporte
+            </span>
+            <span
+              class="px-3 py-1 bg-slate-900/80 backdrop-blur text-xs font-mono text-purple-400 border border-purple-500/30 rounded-full"
+            >
+              Arquitectura de Software
+            </span>
+          </div>
+        </div>
+
+        <!-- Content Section -->
+        <div class="p-8 lg:p-12 flex flex-col justify-between">
+          <div>
+            <h3 class="text-2xl md:text-3xl font-bold text-slate-100 mb-4">
+              Ecosistema de Gestión Logística <br />
+              <span class="text-cyan-400">(Two Way Transfer)</span>
+            </h3>
+
+            <p class="text-slate-400 leading-relaxed mb-6">
+              Diseño y desarrollo de una plataforma integral para la gestión de
+              transporte. Migración de procesos manuales a un sistema digital
+              automatizado, permitiendo seguimiento en tiempo real y
+              optimización de rutas.
+            </p>
+
+            <div class="flex flex-wrap gap-3 mb-8">
+              <span class="flex items-center text-sm text-slate-300">
+                <span class="w-2 h-2 bg-cyan-500 rounded-full mr-2"></span> Go
+              </span>
+              <span class="flex items-center text-sm text-slate-300">
+                <span class="w-2 h-2 bg-red-500 rounded-full mr-2"></span> Angular
+              </span>
+              <span class="flex items-center text-sm text-slate-300">
+                <span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> PostgreSQL
+              </span>
+            </div>
+          </div>
+
+          <div>
+            <button
+              onclick="document.getElementById('project-modal').showModal()"
+              class="inline-flex items-center px-6 py-3 border border-cyan-500 text-cyan-400 font-medium rounded hover:bg-cyan-500/10 transition-colors cursor-pointer group"
+            >
+              Leer Case Study
+              <svg
+                class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal Case Study -->
+<dialog
+  id="project-modal"
+  class="bg-transparent p-0 w-full max-w-4xl backdrop:bg-slate-950/80 backdrop:backdrop-blur-sm m-auto rounded-2xl shadow-2xl"
+>
+  <div
+    class="glass-panel border border-slate-700 w-full h-full max-h-[90vh] overflow-y-auto rounded-2xl"
+  >
+    <div class="p-8 md:p-12">
+      <div class="flex justify-between items-start mb-8">
+        <div>
+          <h2 class="text-2xl font-bold text-white mb-2">
+            Case Study: Two Way Transfer
+          </h2>
+          <p class="text-slate-400">Arquitectura Limpia & Escalabilidad</p>
+        </div>
+        <form method="dialog">
+          <button class="text-slate-400 hover:text-white p-2">
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+        <div class="p-6 bg-slate-800/50 rounded-xl border border-slate-700/50">
+          <h3 class="text-cyan-400 font-bold mb-2">Problema</h3>
+          <p class="text-slate-300 text-sm">
+            Necesidad de centralizar operaciones dispersas y escalar la
+            capacidad de procesamiento de envíos sin aumentar la carga operativa
+            manual.
+          </p>
+        </div>
+        <div class="p-6 bg-slate-800/50 rounded-xl border border-slate-700/50">
+          <h3 class="text-cyan-400 font-bold mb-2">Solución</h3>
+          <p class="text-slate-300 text-sm">
+            Arquitectura modular basada en microservicios (Go) para alta
+            concurrencia, con un frontend reactivo en Angular para la gestión en
+            tiempo real.
+          </p>
+        </div>
+        <div class="p-6 bg-slate-800/50 rounded-xl border border-slate-700/50">
+          <h3 class="text-cyan-400 font-bold mb-2">Resultado</h3>
+          <p class="text-slate-300 text-sm">
+            Ecosistema optimizado que redujo tiempos de gestión en un 40% y
+            permitió escalar a nuevas regiones sin refactorización mayor.
+          </p>
+        </div>
+      </div>
+
+      <div class="prose prose-invert max-w-none text-slate-300">
+        <h3 class="text-xl font-bold text-white mb-4">Detalles Técnicos</h3>
+        <p class="mb-4">
+          La implementación siguió los principios de <strong
+            >Clean Architecture</strong
+          >, separando claramente la lógica de dominio de los detalles de
+          infraestructura. Esto permite cambiar adaptadores (como la base de
+          datos o APIs externas) con mínimo impacto en el núcleo del negocio.
+        </p>
+        <ul class="list-disc pl-5 space-y-2 mb-6">
+          <li>
+            <strong class="text-white">Backend:</strong> Go (Golang) con Gin Framework.
+          </li>
+          <li>
+            <strong class="text-white">Frontend:</strong> Angular + TailwindCSS.
+          </li>
+          <li>
+            <strong class="text-white">Database:</strong> PostgreSQL con optimización
+            de queries para reportes complejos.
+          </li>
+          <li>
+            <strong class="text-white">Infra:</strong> Docker containers orquestados
+            en servidor Linux.
+          </li>
+        </ul>
+      </div>
+
+      <div class="mt-8 pt-8 border-t border-slate-700 flex justify-end">
+        <form method="dialog">
+          <button
+            class="px-6 py-2 bg-slate-700 hover:bg-slate-600 text-white rounded transition-colors"
+          >
+            Cerrar
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<style>
+  dialog::backdrop {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(4px);
+  }
+  dialog[open] {
+    animation: fade-in 0.3s ease-out forwards;
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+</style>
