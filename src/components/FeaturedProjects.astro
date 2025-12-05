@@ -1,5 +1,365 @@
 ---
-
+export const projects = [
+  {
+    id: "twt-access",
+    modalId: "project-twt-access",
+    title: "TWT Access: Ecosistema de Gestión Logística",
+    client: "Two Way Transfer",
+    tag: "Lead Architect", // Etiqueta visual clave
+    image: "/twt-access.png", // Sugiero formato webp
+    imageAlt:
+      "Dashboard del sistema TWT Access mostrando métricas de seguridad",
+    categories: ["Logística", "Microservicios", "Enterprise"],
+    description:
+      "Plataforma integral compuesta por 5 subsistemas críticos. Gestiona desde la seguridad patrimonial y mantenimiento de flota, hasta el intercambio de unidades y control de calidad en tiempo real.",
+    stack: [
+      { label: "Go", color: "bg-cyan-600" },
+      { label: "Angular", color: "bg-red-600" },
+      { label: "Python", color: "bg-yellow-500" },
+      { label: "NodeJS", color: "bg-pink-500" },
+      { label: "PostgreSQL", color: "bg-blue-600" },
+    ],
+    caseStudy: {
+      title: "Case Study: TWT Enterprise Ecosystem",
+      subtitle: "Arquitectura Limpia & Escalabilidad Modular",
+      sections: [
+        {
+          title: "El Reto",
+          body: "La empresa necesitaba centralizar operaciones dispersas (Seguridad, Taller, Intercambios) y agilizar las inspecciones físicas que creaban cuellos de botella operativos.",
+        },
+        {
+          title: "La Solución",
+          body: "Diseñé una arquitectura distribuida basada en microservicios (Go para alto rendimiento, Python para scripting) con un frontend unificado en Angular, permitiendo gestión multi-departamental.",
+        },
+        {
+          title: "Resultados",
+          body: "Reducción del 50% en tiempos de inspección de remolques y escalabilidad exitosa a nuevas sucursales sin deuda técnica significativa.",
+        },
+      ],
+      details: {
+        heading: "Ingeniería & Infraestructura",
+        paragraphs: [
+          "La implementación siguió estrictamente los principios de Clean Architecture, desacoplando la lógica de negocio de los frameworks externos.",
+          "Esto garantiza que el núcleo del sistema sea testearle y mantenible a largo plazo, independientemente de cambios en la UI o base de datos.",
+        ],
+        list: [
+          {
+            label: "Backend Core",
+            value: "Go (Gin) + Python para tareas auxiliares",
+          },
+          { label: "Frontend", value: "Angular 14+ con TailwindCSS" },
+          {
+            label: "Persistencia",
+            value: "PostgreSQL (Optimización de Queries complejos)",
+          },
+          { label: "Despliegue", value: "Docker Containers en Linux Servers" },
+        ],
+      },
+    },
+  },
+  {
+    id: "twt-web",
+    modalId: "project-twt-web",
+    title: "Renovación Corporativa & Portal de Talento",
+    client: "Two Way Transfer",
+    tag: "Full Stack Renovation",
+    image: "/twt.png",
+    imageAlt: "Sitio web corporativo de Two Way Transfer",
+    categories: ["Web Performance", "Recruiting System"],
+    description:
+      "Modernización completa de la presencia digital de la empresa. Incluye un sistema centralizado para bolsa de trabajo, postulación de candidatos y formularios de contacto optimizados.",
+    stack: [
+      { label: "Astro", color: "bg-orange-500" },
+      { label: "React", color: "bg-blue-400" },
+      { label: "Flask", color: "bg-gray-600" },
+      { label: "Tailwind", color: "bg-sky-400" },
+    ],
+    caseStudy: {
+      title: "Case Study: Modernización Web",
+      subtitle: "Velocidad y Conversión de Talento",
+      sections: [
+        {
+          title: "El Reto",
+          body: "La web anterior no reflejaba la modernidad de la empresa y carecía de herramientas eficientes para captar talento (choferes y staff).",
+        },
+        {
+          title: "La Solución",
+          body: "Implementación de Astro para obtener puntajes perfectos en Core Web Vitals, integrado con un backend ligero en Flask para procesar postulaciones.",
+        },
+        {
+          title: "Resultados",
+          body: "Tiempo de carga inferior a 2 segundos (LCP) y centralización exitosa del flujo de reclutamiento digital.",
+        },
+      ],
+      details: {
+        heading: "Stack Híbrido",
+        paragraphs: [
+          "Se utilizó una arquitectura de 'Islas' para combinar contenido estático ultra-rápido con interactividad dinámica donde se necesita.",
+        ],
+        list: [
+          { label: "Frontend", value: "Astro + React components" },
+          {
+            label: "Backend Services",
+            value: "Python Flask & Node.js Express",
+          },
+          { label: "Styling", value: "Tailwind CSS (Diseño Responsivo)" },
+        ],
+      },
+    },
+  },
+  {
+    id: "copy-data",
+    modalId: "project-copy-data",
+    title: "Catálogo Digital de Productos",
+    client: "CopyData De La Frontera MX",
+    tag: "Innobytes Project",
+    image: "/copydatamx.png",
+    imageAlt: "Catálogo de impresoras de Copy Data MX",
+    categories: ["Catálogo Digital", "Lead Generation"],
+    description:
+      "Plataforma interactiva para exhibición de maquinaria de impresión. Transforma un inventario físico complejo en un catálogo digital navegable optimizado para la conversión de cotizaciones.",
+    stack: [
+      { label: "Astro", color: "bg-orange-500" },
+      { label: "React", color: "bg-blue-400" },
+      { label: "Tailwind", color: "bg-sky-400" },
+    ],
+    caseStudy: {
+      title: "Case Study: Digitalización de Inventario",
+      subtitle: "De lo Físico a lo Digital",
+      sections: [
+        {
+          title: "El Reto",
+          body: "El cliente tenía dificultades para mostrar su extenso catálogo de impresoras y refacciones a clientes fuera de su localidad.",
+        },
+        {
+          title: "La Solución",
+          body: "Desarrollo de un sitio estático de alto rendimiento con Astro, permitiendo una navegación fluida por categorías de productos.",
+        },
+        {
+          title: "Resultados",
+          body: "Aumento en la visibilidad de productos específicos y simplificación del proceso de solicitud de cotizaciones.",
+        },
+      ],
+      details: {
+        heading: "Detalles UX/UI",
+        paragraphs: [
+          "Enfoque en la jerarquía visual para destacar las especificaciones técnicas de cada equipo.",
+        ],
+        list: [
+          { label: "Tech", value: "Astro Static Site Generation (SSG)" },
+          { label: "UI Library", value: "React para componentes interactivos" },
+        ],
+      },
+    },
+  },
+  {
+    id: "innobytes",
+    modalId: "project-innobytes",
+    title: "Innobytes Tech: Identidad de Agencia",
+    client: "Innobytes",
+    tag: "Co-Founder",
+    image: "/ib.png",
+    imageAlt: "Landing page de Innobytes Tech",
+    categories: ["Branding", "Servicios B2B"],
+    description:
+      "Landing page estratégica diseñada para posicionar a Innobytes como referente regional en desarrollo de software. Muestra de servicios y captura de leads cualificados.",
+    stack: [
+      { label: "Astro", color: "bg-orange-500" },
+      { label: "Tailwind", color: "bg-sky-400" },
+      { label: "TypeScript", color: "bg-blue-600" },
+    ],
+    caseStudy: {
+      title: "Case Study: Posicionamiento de Marca",
+      subtitle: "Nuestra Carta de Presentación",
+      sections: [
+        {
+          title: "El Objetivo",
+          body: "Crear una presencia digital que transmitiera confianza, modernidad y capacidad técnica a clientes corporativos.",
+        },
+        {
+          title: "Estrategia",
+          body: "Diseño minimalista enfocado en la propuesta de valor, utilizando Astro para garantizar la máxima velocidad posible.",
+        },
+        {
+          title: "Resultados",
+          body: "Consolidación de la imagen de marca y punto de contacto principal para nuevos prospectos regionales.",
+        },
+      ],
+      details: {
+        heading: "Performance First",
+        paragraphs: [
+          "El sitio actúa como 'demo' en vivo de la capacidad de optimización de la agencia.",
+        ],
+        list: [
+          { label: "Core", value: "Astro" },
+          { label: "Styles", value: "Tailwind CSS Custom Theme" },
+        ],
+      },
+    },
+  },
+  {
+    id: "art-services",
+    modalId: "project-art-services",
+    title: "Art Services: Presencia Digital",
+    client: "Art Services",
+    tag: "Innobytes Project",
+    image: "/artservices.png",
+    imageAlt: "Sitio web de Art Services",
+    categories: ["Landing Page", "Identidad"],
+    description:
+      "Sitio web corporativo enfocado en la presentación clara de servicios profesionales. Diseño limpio orientado a la generación de confianza y contacto directo.",
+    stack: [
+      { label: "Astro", color: "bg-orange-500" },
+      { label: "React", color: "bg-blue-400" },
+      { label: "Tailwind", color: "bg-sky-400" },
+    ],
+    caseStudy: {
+      title: "Case Study: Visibilidad Online",
+      subtitle: "Conectando Servicios con Clientes",
+      sections: [
+        {
+          title: "El Problema",
+          body: "La empresa carecía de un canal digital formal para validar sus servicios ante nuevos clientes.",
+        },
+        {
+          title: "La Solución",
+          body: "Implementación rápida de una SPA (Single Page Application) optimizada para SEO local y conversión.",
+        },
+        {
+          title: "Resultados",
+          body: "Establecimiento de un canal formal de contacto y mejora en la percepción profesional de la marca.",
+        },
+      ],
+      details: {
+        heading: "Tech Specs",
+        paragraphs: [
+          "Desarrollo ágil enfocado en la entrega de valor inmediato.",
+        ],
+        list: [{ label: "Stack", value: "Astro + React + Tailwind" }],
+      },
+    },
+  },
+  {
+    id: "pension-gs",
+    modalId: "project-pension-gs",
+    title: "Portal de Servicios G&S",
+    client: "Pensión G&S",
+    tag: "CMS Solution",
+    image: "/pensiongys.png",
+    imageAlt: "Sitio web de Pensión G&S",
+    categories: ["CMS", "Catálogo de Servicios"],
+    description:
+      "Solución web implementada para la visualización externa del catálogo de precios y servicios.",
+    stack: [
+      { label: "WordPress", color: "bg-blue-700" },
+      { label: "Elementor", color: "bg-pink-600" },
+      { label: "CSS3", color: "bg-blue-500" },
+    ],
+    caseStudy: {
+      title: "Case Study: Solución Autoadministrable",
+      subtitle: "Flexibilidad para el Cliente",
+      sections: [
+        {
+          title: "El Requerimiento",
+          body: "El cliente necesitaba un sitio web para mostrar dicho catálogo (precios y servicios).",
+        },
+        {
+          title: "La Solución",
+          body: "Implementación de CMS WordPress con personalización avanzada mediante Elementor y CSS custom.",
+        },
+        {
+          title: "Resultados",
+          body: "Autonomía total del cliente para mostrar su catálogo de servicios y precios.",
+        },
+      ],
+      details: {
+        heading: "Implementación",
+        paragraphs: [
+          "Enfoque en la usabilidad del panel de administración para el usuario final.",
+        ],
+        list: [{ label: "Platform", value: "WordPress" }],
+      },
+    },
+  },
+  {
+    id: "quotify-saas",
+    modalId: "project-quotify",
+    title: "Quotify: Plataforma SaaS de Cotizaciones",
+    client: "Innobytes Tech (Producto Propio)",
+    tag: "SaaS Launch",
+    image: "/quotify.png", // Sugerencia de nombre
+    imageAlt: "Landing page de espera para el SaaS Quotify",
+    categories: ["SaaS", "Product Landing", "Lead Capture"],
+    description:
+      "Micrositio de alto rendimiento diseñado para el lanzamiento estratégico de 'Quotify'. Funciona como herramienta de validación de mercado, presentando las características del futuro SaaS y gestionando una lista de espera (Waitlist) para el acceso a la Beta.",
+    stack: [
+      { label: "Astro", color: "bg-orange-500" },
+      { label: "React", color: "bg-blue-400" },
+      { label: "Tailwind", color: "bg-sky-400" },
+    ],
+    caseStudy: {
+      title: "Case Study: Estrategia de Pre-Lanzamiento",
+      subtitle: "Validación de Producto & Captación de Usuarios",
+      sections: [
+        {
+          title: "El Objetivo",
+          body: "Antes de lanzar el producto final, necesitábamos validar el interés del mercado y construir una base de datos de usuarios tempranos (Early Adopters) dispuestos a probar la Beta.",
+        },
+        {
+          title: "La Estrategia",
+          body: "Desarrollamos una landing page ultrarrápida con Astro que destaca los 'pain points' de la facturación manual. Integramos un formulario de pre-registro optimizado para maximizar la conversión de visitas a leads.",
+        },
+        {
+          title: "Funcionalidad",
+          body: "El sitio no solo informa, sino que vende la visión del producto, mostrando 'teasers' de la interfaz y anunciando el roadmap de lanzamiento.",
+        },
+      ],
+      details: {
+        heading: "Stack de Conversión",
+        paragraphs: [
+          "El uso de Astro garantiza que la página cargue instantáneamente, lo cual es crítico para evitar el rebote en campañas de marketing pagadas.",
+        ],
+        list: [
+          { label: "Core", value: "Astro (Static Generation)" },
+          { label: "Interactivity", value: "React (Formulario de Registro)" },
+          { label: "Styling", value: "Tailwind CSS" },
+        ],
+      },
+    },
+  },
+  {
+    id: "internal-projects",
+    modalId: "project-internal",
+    title: "Proyectos Confidenciales & R&D",
+    client: "Innobytes / Privados",
+    tag: "In Development",
+    image: "/privates.jpg", // Usa una imagen abstracta de código aquí
+    imageAlt: "Código abstracto en pantalla",
+    categories: ["SaaS", "Internal Tools"],
+    description:
+      "Actualmente desarrollando soluciones SaaS propietarias y proyectos para empresas privadas. Enfocado en arquitecturas escalables y nuevos modelos de negocio.",
+    stack: [
+      { label: "Go", color: "bg-cyan-600" },
+      { label: "Angular", color: "bg-black" },
+      { label: "Cloud", color: "bg-purple-600" },
+    ],
+    caseStudy: {
+      title: "Innovation Lab",
+      subtitle: "Construyendo el Futuro",
+      sections: [
+        {
+          title: "Enfoque",
+          body: "Investigación y desarrollo continuo de productos propios (SaaS) y soluciones a medida para clientes bajo acuerdos de confidencialidad (NDA).",
+        },
+      ],
+      details: {
+        heading: "Áreas de Foco",
+        paragraphs: ["Exploración de nuevas tecnologías y arquitecturas."],
+        list: [],
+      },
+    },
+  },
+];
 ---
 
 <section id="projects" class="py-24 bg-slate-900/30">
@@ -9,193 +369,153 @@
       <div class="h-1 w-20 bg-cyan-500 rounded"></div>
     </div>
 
-    <!-- Project Card -->
-    <div
-      class="glass-panel rounded-2xl overflow-hidden border border-slate-700/50 hover:border-cyan-500/30 transition-all duration-300"
-    >
-      <div class="grid grid-cols-1 lg:grid-cols-2">
-        <!-- Image Section -->
-        <div class="relative bg-slate-800 h-64 lg:h-auto overflow-hidden group">
-          <div
-            class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent z-10 opacity-60"
-          >
-          </div>
-          <!-- Placeholder for Project Screenshot -->
-          <div
-            class="w-full h-full bg-slate-800 flex items-center justify-center group-hover:scale-105 transition-transform duration-700"
-          >
-            <span class="font-code text-slate-600 text-lg"
-              >/assets/projects/twt-dashboard.png</span
-            >
-          </div>
+    <div class="space-y-12">
+      {
+        projects.map((project) => (
+          <div class="glass-panel rounded-2xl overflow-hidden border border-slate-700/50 hover:border-cyan-500/30 transition-all duration-300">
+            <div class="grid grid-cols-1 lg:grid-cols-2">
+              <div class="relative bg-slate-800 h-64 lg:h-auto overflow-hidden group">
+                <div class="absolute inset-0 bg-linear-to-t from-slate-900 to-transparent z-10 opacity-60" />
+                <img
+                  src={project.image}
+                  alt={project.imageAlt || project.title}
+                  loading="lazy"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
 
-          <div class="absolute bottom-4 left-4 z-20 flex gap-2">
-            <span
-              class="px-3 py-1 bg-slate-900/80 backdrop-blur text-xs font-mono text-cyan-400 border border-cyan-500/30 rounded-full"
-            >
-              Logística & Transporte
-            </span>
-            <span
-              class="px-3 py-1 bg-slate-900/80 backdrop-blur text-xs font-mono text-purple-400 border border-purple-500/30 rounded-full"
-            >
-              Arquitectura de Software
-            </span>
-          </div>
-        </div>
+                <div class="absolute bottom-4 left-4 z-20 flex gap-2 flex-wrap">
+                  {project.categories.map((category) => (
+                    <span class="px-3 py-1 bg-slate-900/80 backdrop-blur text-xs font-mono text-cyan-400 border border-cyan-500/30 rounded-full">
+                      {category}
+                    </span>
+                  ))}
+                </div>
+              </div>
 
-        <!-- Content Section -->
-        <div class="p-8 lg:p-12 flex flex-col justify-between">
-          <div>
-            <h3 class="text-2xl md:text-3xl font-bold text-slate-100 mb-4">
-              Ecosistema de Gestión Logística <br />
-              <span class="text-cyan-400">(Two Way Transfer)</span>
-            </h3>
+              <div class="p-8 lg:p-12 flex flex-col justify-between">
+                <div>
+                  <h3 class="text-2xl md:text-3xl font-bold text-slate-100 mb-4">
+                    {project.title} <br />
+                    <span class="text-cyan-400">{project.client}</span>
+                  </h3>
 
-            <p class="text-slate-400 leading-relaxed mb-6">
-              Diseño y desarrollo de una plataforma integral para la gestión de
-              transporte. Migración de procesos manuales a un sistema digital
-              automatizado, permitiendo seguimiento en tiempo real y
-              optimización de rutas.
-            </p>
+                  <p class="text-slate-400 leading-relaxed mb-6">
+                    {project.description}
+                  </p>
 
-            <div class="flex flex-wrap gap-3 mb-8">
-              <span class="flex items-center text-sm text-slate-300">
-                <span class="w-2 h-2 bg-cyan-500 rounded-full mr-2"></span> Go
-              </span>
-              <span class="flex items-center text-sm text-slate-300">
-                <span class="w-2 h-2 bg-red-500 rounded-full mr-2"></span> Angular
-              </span>
-              <span class="flex items-center text-sm text-slate-300">
-                <span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> PostgreSQL
-              </span>
+                  <div class="flex flex-wrap gap-3 mb-8">
+                    {project.stack.map((tech) => (
+                      <span class="flex items-center text-sm text-slate-300">
+                        <span
+                          class={`w-2 h-2 ${tech.color} rounded-full mr-2`}
+                        />
+                        {tech.label}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div>
+                  <button
+                    onclick={`document.getElementById('${project.modalId}').showModal()`}
+                    class="inline-flex items-center px-6 py-3 border border-cyan-500 text-cyan-400 font-medium rounded hover:bg-cyan-500/10 transition-colors cursor-pointer group"
+                  >
+                    Leer Caso
+                    <svg
+                      class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M14 5l7 7m0 0l-7 7m7-7H3"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
             </div>
           </div>
-
-          <div>
-            <button
-              onclick="document.getElementById('project-modal').showModal()"
-              class="inline-flex items-center px-6 py-3 border border-cyan-500 text-cyan-400 font-medium rounded hover:bg-cyan-500/10 transition-colors cursor-pointer group"
-            >
-              Leer Case Study
-              <svg
-                class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-              </svg>
-            </button>
-          </div>
-        </div>
-      </div>
+        ))
+      }
     </div>
   </div>
 </section>
 
-<!-- Modal Case Study -->
-<dialog
-  id="project-modal"
-  class="bg-transparent p-0 w-full max-w-4xl backdrop:bg-slate-950/80 backdrop:backdrop-blur-sm m-auto rounded-2xl shadow-2xl"
->
-  <div
-    class="glass-panel border border-slate-700 w-full h-full max-h-[90vh] overflow-y-auto rounded-2xl"
-  >
-    <div class="p-8 md:p-12">
-      <div class="flex justify-between items-start mb-8">
-        <div>
-          <h2 class="text-2xl font-bold text-white mb-2">
-            Case Study: Two Way Transfer
-          </h2>
-          <p class="text-slate-400">Arquitectura Limpia & Escalabilidad</p>
-        </div>
-        <form method="dialog">
-          <button class="text-slate-400 hover:text-white p-2">
-            <svg
-              class="w-6 h-6"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M6 18L18 6M6 6l12 12"></path>
-            </svg>
-          </button>
-        </form>
-      </div>
+{
+  projects.map((project) => (
+    <dialog
+      id={project.modalId}
+      class="bg-transparent p-0 w-full max-w-4xl backdrop:bg-slate-950/80 backdrop:backdrop-blur-sm m-auto rounded-2xl shadow-2xl"
+    >
+      <div class="glass-panel border border-slate-700 w-full h-full max-h-[90vh] overflow-y-auto rounded-2xl">
+        <div class="p-8 md:p-12">
+          <div class="flex justify-between items-start mb-8">
+            <div>
+              <h2 class="text-2xl font-bold text-white mb-2">
+                {project.caseStudy.title}
+              </h2>
+              <p class="text-slate-400">{project.caseStudy.subtitle}</p>
+            </div>
+            <form method="dialog">
+              <button class="text-slate-400 hover:text-white p-2">
+                <svg
+                  class="w-6 h-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M6 18L18 6M6 6l12 12"
+                  />
+                </svg>
+              </button>
+            </form>
+          </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
-        <div class="p-6 bg-slate-800/50 rounded-xl border border-slate-700/50">
-          <h3 class="text-cyan-400 font-bold mb-2">Problema</h3>
-          <p class="text-slate-300 text-sm">
-            Necesidad de centralizar operaciones dispersas y escalar la
-            capacidad de procesamiento de envíos sin aumentar la carga operativa
-            manual.
-          </p>
-        </div>
-        <div class="p-6 bg-slate-800/50 rounded-xl border border-slate-700/50">
-          <h3 class="text-cyan-400 font-bold mb-2">Solución</h3>
-          <p class="text-slate-300 text-sm">
-            Arquitectura modular basada en microservicios (Go) para alta
-            concurrencia, con un frontend reactivo en Angular para la gestión en
-            tiempo real.
-          </p>
-        </div>
-        <div class="p-6 bg-slate-800/50 rounded-xl border border-slate-700/50">
-          <h3 class="text-cyan-400 font-bold mb-2">Resultado</h3>
-          <p class="text-slate-300 text-sm">
-            Ecosistema optimizado que redujo tiempos de gestión en un 40% y
-            permitió escalar a nuevas regiones sin refactorización mayor.
-          </p>
-        </div>
-      </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            {project.caseStudy.sections.map((section) => (
+              <div class="p-6 bg-slate-800/50 rounded-xl border border-slate-700/50">
+                <h3 class="text-cyan-400 font-bold mb-2">{section.title}</h3>
+                <p class="text-slate-300 text-sm">{section.body}</p>
+              </div>
+            ))}
+          </div>
 
-      <div class="prose prose-invert max-w-none text-slate-300">
-        <h3 class="text-xl font-bold text-white mb-4">Detalles Técnicos</h3>
-        <p class="mb-4">
-          La implementación siguió los principios de <strong
-            >Clean Architecture</strong
-          >, separando claramente la lógica de dominio de los detalles de
-          infraestructura. Esto permite cambiar adaptadores (como la base de
-          datos o APIs externas) con mínimo impacto en el núcleo del negocio.
-        </p>
-        <ul class="list-disc pl-5 space-y-2 mb-6">
-          <li>
-            <strong class="text-white">Backend:</strong> Go (Golang) con Gin Framework.
-          </li>
-          <li>
-            <strong class="text-white">Frontend:</strong> Angular + TailwindCSS.
-          </li>
-          <li>
-            <strong class="text-white">Database:</strong> PostgreSQL con optimización
-            de queries para reportes complejos.
-          </li>
-          <li>
-            <strong class="text-white">Infra:</strong> Docker containers orquestados
-            en servidor Linux.
-          </li>
-        </ul>
-      </div>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <h3 class="text-xl font-bold text-white mb-4">
+              {project.caseStudy.details.heading}
+            </h3>
+            {project.caseStudy.details.paragraphs.map((paragraph) => (
+              <p class="mb-4">{paragraph}</p>
+            ))}
+            <ul class="list-disc pl-5 space-y-2 mb-6">
+              {project.caseStudy.details.list.map((item) => (
+                <li>
+                  <strong class="text-white">{item.label}:</strong> {item.value}
+                </li>
+              ))}
+            </ul>
+          </div>
 
-      <div class="mt-8 pt-8 border-t border-slate-700 flex justify-end">
-        <form method="dialog">
-          <button
-            class="px-6 py-2 bg-slate-700 hover:bg-slate-600 text-white rounded transition-colors"
-          >
-            Cerrar
-          </button>
-        </form>
+          <div class="mt-8 pt-8 border-t border-slate-700 flex justify-end">
+            <form method="dialog">
+              <button class="px-6 py-2 bg-slate-700 hover:bg-slate-600 text-white rounded transition-colors">
+                Cerrar
+              </button>
+            </form>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</dialog>
+    </dialog>
+  ))
+}
 
 <style>
   dialog::backdrop {
