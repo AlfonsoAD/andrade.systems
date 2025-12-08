@@ -9,6 +9,7 @@ export const projects = [
     image: "/twt-access.png", // Sugiero formato webp
     imageAlt:
       "Dashboard del sistema TWT Access mostrando métricas de seguridad",
+    visitLink: "https://cloud.twt.com.mx",
     categories: ["Logística", "Microservicios", "Enterprise"],
     description:
       "Plataforma integral compuesta por 5 subsistemas críticos. Gestiona desde la seguridad patrimonial y mantenimiento de flota, hasta el intercambio de unidades y control de calidad en tiempo real.",
@@ -47,7 +48,7 @@ export const projects = [
             label: "Backend Core",
             value: "Go (Gin) + Python para tareas auxiliares",
           },
-          { label: "Frontend", value: "Angular 14+ con TailwindCSS" },
+          { label: "Frontend", value: "Angular 19+ con TailwindCSS" },
           {
             label: "Persistencia",
             value: "PostgreSQL (Optimización de Queries complejos)",
@@ -65,6 +66,7 @@ export const projects = [
     tag: "Full Stack Renovation",
     image: "/twt.png",
     imageAlt: "Sitio web corporativo de Two Way Transfer",
+    visitLink: "https://twt.com.mx",
     categories: ["Web Performance", "Recruiting System"],
     description:
       "Modernización completa de la presencia digital de la empresa. Incluye un sistema centralizado para bolsa de trabajo, postulación de candidatos y formularios de contacto optimizados.",
@@ -115,6 +117,7 @@ export const projects = [
     tag: "Innobytes Project",
     image: "/copydatamx.png",
     imageAlt: "Catálogo de impresoras de Copy Data MX",
+    visitLink: "https://copydatamx.pages.dev",
     categories: ["Catálogo Digital", "Lead Generation"],
     description:
       "Plataforma interactiva para exhibición de maquinaria de impresión. Transforma un inventario físico complejo en un catálogo digital navegable optimizado para la conversión de cotizaciones.",
@@ -160,6 +163,7 @@ export const projects = [
     tag: "Co-Founder",
     image: "/ib.png",
     imageAlt: "Landing page de Innobytes Tech",
+    visitLink: "https://innobytes.tech",
     categories: ["Branding", "Servicios B2B"],
     description:
       "Landing page estratégica diseñada para posicionar a Innobytes como referente regional en desarrollo de software. Muestra de servicios y captura de leads cualificados.",
@@ -205,6 +209,7 @@ export const projects = [
     tag: "Innobytes Project",
     image: "/artservices.png",
     imageAlt: "Sitio web de Art Services",
+    visitLink: "https://artservices.com.mx",
     categories: ["Landing Page", "Identidad"],
     description:
       "Sitio web corporativo enfocado en la presentación clara de servicios profesionales. Diseño limpio orientado a la generación de confianza y contacto directo.",
@@ -247,6 +252,7 @@ export const projects = [
     tag: "CMS Solution",
     image: "/pensiongys.png",
     imageAlt: "Sitio web de Pensión G&S",
+    visitLink: "https://empresasgys.com",
     categories: ["CMS", "Catálogo de Servicios"],
     description:
       "Solución web implementada para la visualización externa del catálogo de precios y servicios.",
@@ -289,6 +295,7 @@ export const projects = [
     tag: "SaaS Launch",
     image: "/quotify.png", // Sugerencia de nombre
     imageAlt: "Landing page de espera para el SaaS Quotify",
+    visitLink: "https://quotify.cloud",
     categories: ["SaaS", "Product Landing", "Lead Capture"],
     description:
       "Micrositio de alto rendimiento diseñado para el lanzamiento estratégico de 'Quotify'. Funciona como herramienta de validación de mercado, presentando las características del futuro SaaS y gestionando una lista de espera (Waitlist) para el acceso a la Beta.",
@@ -337,7 +344,7 @@ export const projects = [
     imageAlt: "Código abstracto en pantalla",
     categories: ["SaaS", "Internal Tools"],
     description:
-      "Actualmente desarrollando soluciones SaaS propietarias y proyectos para empresas privadas. Enfocado en arquitecturas escalables y nuevos modelos de negocio.",
+      "Actualmente desarrollando soluciones SaaS propias y proyectos para empresas privadas. Enfocado en arquitecturas escalables y nuevos modelos de negocio.",
     stack: [
       { label: "Go", color: "bg-cyan-600" },
       { label: "Angular", color: "bg-black" },
@@ -415,7 +422,7 @@ export const projects = [
                   </div>
                 </div>
 
-                <div>
+                <div class="flex flex-row items-center gap-2">
                   <button
                     onclick={`document.getElementById('${project.modalId}').showModal()`}
                     class="inline-flex items-center px-6 py-3 border border-cyan-500 text-cyan-400 font-medium rounded hover:bg-cyan-500/10 transition-colors cursor-pointer group"
@@ -435,6 +442,28 @@ export const projects = [
                       />
                     </svg>
                   </button>
+                  {project.visitLink && (
+                    <a
+                      href={project.visitLink}
+                      target="_blank"
+                      class="inline-flex items-center px-6 py-3 border border-cyan-500 text-cyan-400 font-medium rounded hover:bg-cyan-500/10 transition-colors cursor-pointer group"
+                    >
+                      Visitar
+                      <svg
+                        class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M14 5l7 7m0 0l-7 7m7-7H3"
+                        />
+                      </svg>
+                    </a>
+                  )}
                 </div>
               </div>
             </div>

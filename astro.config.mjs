@@ -8,7 +8,7 @@ import sitemap from "@astrojs/sitemap";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://innobytes.tech",
+  site: "https://andrade.systems",
   vite: {
     plugins: [tailwindcss()],
   },
