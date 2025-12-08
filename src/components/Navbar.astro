@@ -38,12 +38,12 @@ const navLinks = [
               </a>
             ))
           }
-          <a
+          <!-- <a
             href="#"
             class="ml-4 px-4 py-2 border border-cyan-500 text-cyan-400 rounded hover:bg-cyan-500/10 transition-all text-sm font-medium"
           >
             Descargar CV
-          </a>
+          </a> -->
         </nav>
 
         <!-- Mobile Menu Button -->
@@ -83,36 +83,36 @@ const navLinks = [
         </div>
       </div>
     </div>
-
-    <!-- Mobile Menu Overlay -->
-    <div
-      id="mobile-menu"
-      class="fixed inset-0 z-40 bg-slate-900/98 backdrop-blur-xl transform translate-x-full transition-transform duration-300 md:hidden flex flex-col justify-center items-center"
-    >
-      <div class="space-y-8 text-center">
-        {
-          navLinks.map((link) => (
-            <a
-              href={link.href}
-              class="block text-2xl font-bold text-slate-300 hover:text-cyan-400 transition-colors"
-              onclick="document.getElementById('mobile-menu').classList.add('translate-x-full'); document.getElementById('menu-icon').classList.remove('hidden'); document.getElementById('close-icon').classList.add('hidden');"
-            >
-              {link.name}
-            </a>
-          ))
-        }
-        <div class="pt-8">
-          <a
-            href="#"
-            class="px-8 py-3 border border-cyan-500 text-cyan-400 rounded-lg hover:bg-cyan-500/10 transition-all text-lg font-medium"
-          >
-            Descargar CV
-          </a>
-        </div>
-      </div>
-    </div>
   </div>
 </header>
+
+<!-- Mobile Menu Overlay -->
+<div
+  id="mobile-menu"
+  class="fixed inset-0 z-40 bg-slate-900/98 backdrop-blur-xl transform translate-x-full transition-transform duration-300 md:hidden flex flex-col justify-center items-center"
+>
+  <div class="space-y-8 text-center">
+    {
+      navLinks.map((link) => (
+        <a
+          href={link.href}
+          class="block text-2xl font-bold text-slate-300 hover:text-cyan-400 transition-colors"
+          onclick="document.getElementById('mobile-menu').classList.add('translate-x-full'); document.getElementById('menu-icon').classList.remove('hidden'); document.getElementById('close-icon').classList.add('hidden');"
+        >
+          {link.name}
+        </a>
+      ))
+    }
+    <!-- <div class="pt-8">
+      <a
+        href="#"
+        class="px-8 py-3 border border-cyan-500 text-cyan-400 rounded-lg hover:bg-cyan-500/10 transition-all text-lg font-medium"
+      >
+        Descargar CV
+      </a>
+    </div> -->
+  </div>
+</div>
 
 <script>
   const navbar = document.getElementById("navbar");
